@@ -1,0 +1,22 @@
+{
+  "run_name": "main_sgd",
+  "config": {
+    "opt": "sgd",
+    "dataset": "cifar10",
+    "epochs": 100,
+    "batch_size": 128,
+    "lr": 0.1,
+    "wd": 0.0005,
+    "alpha": 0.5,
+    "seed": 42,
+    "num_workers": 4,
+    "tag": "main_sgd"
+  },
+  "best_test_acc": 94.9,
+  "final_test_acc": 94.85,
+  "final_train_loss": 0.0024,
+  "late_loss_std": 0.0025,
+  "opt_state_mb": 42.63,
+  "peak_mem_mb": 2270.0,
+  "total_time_sec": 1842.5
+}

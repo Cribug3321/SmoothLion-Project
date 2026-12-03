@@ -1,0 +1,22 @@
+{
+  "run_name": "main_adamw",
+  "config": {
+    "opt": "adamw",
+    "dataset": "cifar10",
+    "epochs": 100,
+    "batch_size": 128,
+    "lr": 0.001,
+    "wd": 0.01,
+    "alpha": 0.5,
+    "seed": 42,
+    "num_workers": 4,
+    "tag": "main_adamw"
+  },
+  "best_test_acc": 93.65,
+  "final_test_acc": 93.59,
+  "final_train_loss": 0.0007,
+  "late_loss_std": 0.0026,
+  "opt_state_mb": 85.25,
+  "peak_mem_mb": 2270.0,
+  "total_time_sec": 1841.1
+}
